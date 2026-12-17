@@ -1,0 +1,11 @@
+{
+  "name": "free-medical-appointment-kit",
+  "version": "1.0.0",
+  "description": "Free fillable, printable kit for patients and caregivers (appointment tracker, medicine list, symptoms log, questions for the doctor, insurance card log). Education and organization only - not medical advice. By Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  }
+}

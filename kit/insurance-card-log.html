@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insurance Card Log - Freebies Kit - Asdale Dynamics, LLC</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: #1a1a1a; line-height: 1.5; padding: 16px; max-width: 800px; margin: 0 auto; font-size: 13px; }
+  @page { size: Letter; margin: 14mm; }
+  .kit-band { background: #1f2937; color: #ffffff; padding: 12px 16px; border-radius: 8px 8px 0 0; margin-bottom: 16px; }
+  .kit-band .kit { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; color: #93c5fd; }
+  .kit-band h1 { margin: 0; font-size: 19px; font-weight: 700; }
+  .kit-band .credit { font-size: 11px; color: #cbd5e1; margin-top: 6px; }
+  .notice { background: #fffbeb; border-left: 4px solid #d97706; padding: 10px 14px; margin-bottom: 16px; font-size: 11.5px; border-radius: 0 6px 6px 0; }
+  .notice strong { color: #92400e; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; color: #1f2937; border-bottom: 2px solid #1f2937; padding-bottom: 4px; margin: 20px 0 10px 0; }
+  h3 { font-size: 12.5px; margin: 14px 0 6px 0; color: #374151; }
+  .patient-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .field label { font-size: 11px; font-weight: 700; color: #374151; text-transform: uppercase; letter-spacing: 0.05em; }
+  .field input, .field textarea { border: 1px solid #cbd5e1; border-radius: 6px; padding: 6px 8px; font-size: 12px; background: #ffffff; }
+  .field input:focus, .field textarea:focus { outline: 2px solid #2563eb; border-color: #2563eb; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+  th, td { border: 1px solid #9ca3af; padding: 7px 9px; text-align: left; font-size: 12px; vertical-align: top; }
+  th { background: #f3f4f6; font-weight: 700; color: #1f2937; text-transform: uppercase; font-size: 10.5px; letter-spacing: 0.05em; }
+  .row-blank td { height: 34px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .two-col > * { min-width: 0; }
+  .actions { margin-top: 18px; }
+  .button { display: inline-block; background: #1f2937; color: #ffffff; border: none; border-radius: 6px; padding: 8px 14px; font-size: 12px; font-weight: 700; cursor: pointer; text-decoration: none; }
+  .button:hover { background: #111827; }
+  .print-only { display: none; }
+  @media print {
+    body { padding: 0; font-size: 12px; }
+    .actions, .print-hide { display: none !important; }
+    .print-only { display: block !important; }
+    table, .field { break-inside: avoid; }
+    tr { break-inside: avoid; }
+    .notice { break-inside: avoid; }
+    a[href]:after { content: none; }
+  }
+  .footer { margin-top: 22px; border-top: 1px solid #d1d5db; padding-top: 10px; font-size: 10.5px; color: #6b7280; }
+</style>
+</head>
+<body>
+
+<div class="kit-band">
+  <div class="kit">Freebies Kit &middot; Asdale Dynamics, LLC</div>
+  <h1>Insurance Card Log</h1>
+  <div class="credit">Fillable and printable. Education and organization only &mdash; not medical advice.</div>
+</div>
+
+<div class="notice">
+  <strong>How to use:</strong> Copy the details from your insurance card(s) here so you do not have to dig through your wallet at the pharmacy or clinic. Update this sheet when your plan changes. Keep it with your other kit pages. This sheet stores your own information&mdash;do not share it with anyone you do not trust.
+</div>
+
+<h2>Patient Information</h2>
+<div class="patient-grid">
+  <div class="field"><label>Patient name</label><input type="text" name="patient-name"></div>
+  <div class="field"><label>Date of birth</label><input type="text" name="dob"></div>
+  <div class="field"><label>Insurance company</label><input type="text" name="insurer"></div>
+  <div class="field"><label>Plan name</label><input type="text" name="plan-name"></div>
+  <div class="field"><label>Member ID</label><input type="text" name="member-id"></div>
+  <div class="field"><label>Group number</label><input type="text" name="group-number"></div>
+</div>
+
+<h2>Coverage and Costs</h2>
+<div class="two-col">
+  <div class="field"><label>Primary care copay</label><input type="text" name="copay-pcp"></div>
+  <div class="field"><label>Specialist copay</label><input type="text" name="copay-specialist"></div>
+  <div class="field"><label>Urgent care copay</label><input type="text" name="copay-urgent"></div>
+  <div class="field"><label>Emergency room copay</label><input type="text" name="copay-er"></div>
+  <div class="field"><label>Prescription copay</label><input type="text" name="copay-rx"></div>
+  <div class="field"><label>Annual deductible</label><input type="text" name="deductible"></div>
+  <div class="field"><label>Effective date</label><input type="text" name="effective-date"></div>
+  <div class="field" style="grid-column: 1 / -1;"><label>Member services phone</label><input type="text" name="member-phone"></div>
+</div>
+
+<h2>Additional Cards</h2>
+<table>
+  <thead>
+    <tr><th style="width:20%">Card type (dental, vision, Medicare, etc.)</th><th style="width:20%">Insurance company</th><th style="width:20%">Member ID</th><th style="width:20%">Phone</th><th style="width:20%">Notes</th></tr>
+  </thead>
+  <tbody>
+    <tr class="row-blank"><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr class="row-blank"><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+</table>
+
+<h3 style="margin-top:26px;">Pharmacy</h3>
+<div class="two-col">
+  <div class="field"><label>Pharmacy name</label><input type="text" name="pharmacy-name"></div>
+  <div class="field"><label>Pharmacy phone</label><input type="text" name="pharmacy-phone"></div>
+  <div class="field" style="grid-column: 1 / -1;"><label>Address</label><input type="text" name="pharmacy-address"></div>
+</div>
+
+<div class="actions">
+  <button class="button" onclick="window.print()">Print this sheet</button>
+</div>
+
+<div class="print-only">
+  <p style="font-size:10px; color:#6b7280; margin-top:8px;">Fill this out on screen, then print &mdash; or print first and write by hand.</p>
+</div>
+
+<div class="footer">
+  Freebies Kit &middot; Insurance Card Log &middot; &copy; 2026 Asdale Dynamics, LLC &middot;
+  Education and organization only &mdash; not medical advice. Talk to your care team before making health decisions.
+</div>
+
+</body>
+</html>
